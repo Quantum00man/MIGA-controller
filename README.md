@@ -388,3 +388,11 @@ All Plotly charts in the control and archive pages use a shared Nature-like scie
 ## Author
 
 Yiming MENG — MIGA / Cold Atoms Bordeaux, Université de Bordeaux.
+
+## License
+
+MIGA Controller is available under the [PolyForm Noncommercial License 1.0.0](LICENSE). The license permits noncommercial use and includes provisions for educational institutions and public research organizations; see the full license for the applicable terms.
+
+For commercial licensing inquiries, contact the project maintainer through [GitHub](https://github.com/Quantum00man).
+
+Third-party components retain their own licenses, including [Tabler](static/vendor/tabler/LICENSE).
